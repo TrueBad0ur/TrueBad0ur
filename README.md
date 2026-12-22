@@ -23,6 +23,7 @@ I build tools for Kubernetes, OpenBSD, Windows and unusual hardware.
 ### Systems & self-hosted
 - [nixosconfig](https://github.com/TrueBad0ur/nixosconfig) — My NixOS configuration
 - [agents-setup](https://github.com/TrueBad0ur/agents-setup) — My AGENTS.md system prompt and reusable agent skills (repo-audit)
+- [openbsd-configs](https://github.com/TrueBad0ur/openbsd-configs) — My OpenBSD setup and dotfiles, powering [オープンビーエスディー.きく.コム](https://オープンビーエスディー.きく.コム) on [openbsd.amsterdam](openbsd.amsterdam): [mirrors](https://オープンビーエスディー.きく.コム/mirrors) and [mails](https://オープンビーエスディー.きく.コム/mails)
 - [yomekuro](https://github.com/TrueBad0ur/yomekuro) — Self-hosted manga/ranobe library with automatic mokuro OCR
 - [selfhosted-music-server](https://github.com/TrueBad0ur/selfhosted-music-server) — Navidrome + AudioMuse-AI music server with library analysis and similar-track discovery
 - [habits-tracker](https://github.com/TrueBad0ur/habits-tracker) — Telegram Mini App habit tracker for group chats: streaks, achievements, leaderboard
